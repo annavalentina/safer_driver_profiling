@@ -1,0 +1,35 @@
+# Local configuration and credentials
+*.properties
+*.properties.*
+!safer.properties.example
+.env*
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+
+# Driver data, exports and trained models
+profiles/
+models/
+data/
+*.csv
+*.parquet
+*.jsonl
+*.sql
+*.pt
+*.npz
+*.log
+
+# Local development
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+build.docker.sh
+.Dockerfile

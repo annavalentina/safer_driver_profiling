@@ -1,0 +1,7 @@
+numpy
+pandas
+pyarrow
+sqlalchemy
+tqdm
+torch
+pymysql

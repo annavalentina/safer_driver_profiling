@@ -1,0 +1,34 @@
+# SAFER configuration
+
+# Database
+db.host=localhost
+db.port=3306
+db.user=CHANGE_ME
+db.password=CHANGE_ME
+db.database=CHANGE_ME
+
+profile.source.table=source_table
+profile.daily.table=
+
+# Sequence construction
+window.points=10
+
+# Raw NAVARCHOS speed -> km/h
+speed.to.kmh.scale=0.036
+
+model.dir=models/baseline_10pt
+
+tcn.model.dir=models/driving
+tcn.seed=42
+tcn.batch.size=512
+tcn.epochs=30
+tcn.learning.rate=0.001
+tcn.patience=5
+
+profile.output.dir=profiles
+profile.stride=5
+profile.max.gap.seconds=300
+profile.unsafe.threshold=0.50
+profile.batch.size=2048
+profile.max.gps.speed.kmh=180
+profile.overspeed.margin=0.2
